@@ -119,7 +119,7 @@ jobs:
               override fun onCreate(savedInstanceState: Bundle?) {
                   super.onCreate(savedInstanceState)
 
-                  val voiceIntent = Intent(Intent.ACTION_VOICE_ASSIST).apply {
+                  val voiceIntent = Intent("android.intent.action.VOICE_ASSIST").apply {
                       addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                   }
 
